@@ -1,1 +1,1 @@
-Welcome to the AdvancedSQL wiki!
+Welcome to the AdvancedSQL wiki, check the sections!
